@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daffa Malika Ginting | Portfolio</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="container nav-content">
+    <div class="logo" data-key="logo">PORTFOLIO</div>
+
+    <div class="menu-toggle" id="menuToggle">☰</div>
+
+    <nav id="navMenu">
+      <a href="#about" data-key="navAbout">About</a>
+      <a href="#education" data-key="navEducation">Education</a>
+      <a href="#experience" data-key="navExperience">Experience</a>
+      <a href="#certificates" data-key="navCertificates">Certificates</a>
+      <a href="#skills" data-key="navSkills">Skills</a>
+      <a href="#projects" data-key="navProjects">Projects</a>
+      <a href="#contact" class="nav-highlight" data-key="navContact">Message / Feedback</a>
+      
+      <!-- Menu Bahasa -->
+      <div class="nav-dropdown">
+        <a href="#" class="nav-link" id="languageToggle" data-key="navLanguage">
+          Language <i class="fa-solid fa-chevron-down"></i>
+        </a>
+        <div class="dropdown-menu" id="languageMenu">
+          <a href="#" class="set-language" data-lang="en">English</a>
+          <a href="#" class="set-language" data-lang="id">Indonesia</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="container hero-content">
+
+    <div class="hero-text">
+      <h1 data-key="hero">
+        Welcome to My Website Portfolio<br>
+        I’m <span class="highlight">Daffa Malika Ginting,S.Kom</span><br>
+        Informatics Engineering Graduate
+      </h1>
+
+      <div class="contact-dropdown">
+        <button class="btn-primary" id="contactToggle" data-key="contactBtn">
+          Information & Contact <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+        <div class="contact-menu" id="contactMenu">
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope" style="color:#EA4335;"></i>
+            <a href="mailto:daffamalikaginting17@gmail.com" data-key="contactEmail">
+              daffamalikaginting17@gmail.com
+            </a>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-phone" style="color:#34A853;"></i>
+            <a href="https://wa.me/6289662990608" target="_blank" data-key="contactPhone">
+              +62 896 6299 0608
+            </a>
+          </div>
+
+          <div class="contact-social">
+            <a href="https://www.linkedin.com/" target="_blank">
+              <i class="fa-brands fa-linkedin" style="color:#0077b5;"></i>
+              <span data-key="contactLinkedin">Linkedin</span>
+            </a>
+            <a href="https://github.com/GintingDmg17" target="_blank">
+              <i class="fa-brands fa-github" style="color:#333;"></i>
+              <span data-key="contactGithub">Github</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img
+        src="{{ url_for('static', filename='img/DaffaMalikaGinting.jpg') }}"
+        alt="Profile"
+      />
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="section">
+  <div class="container narrow">
+    <h2 data-key="aboutTitle">About Me</h2>
+    <div class="about-card">
+      <p data-key="aboutText">
+        I am a graduate of Bachelor of Informatics Engineering from Krisnadwipayana University (2025) with experience in Fullstack Web Development through Independent Study and a Certified Internship (MSIB, Feb–Jun 2024); during my studies, I actively participated in the university futsal club and competitions, which strengthened my teamwork and discipline; I aspire to develop in IT-related roles such as IT Support, Front-End Web Development, Machine Learning, or Automation, aiming to deliver meaningful solutions and innovations; I possess technical skills in basic programming, front-end web development, data analysis, machine learning, AI prompt engineering, and Microsoft Office, alongside soft skills in communication, problem-solving, teamwork, perfectionism, and adaptability, enabling me to work effectively and contribute maximally in a team.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section id="education" class="section gray">
+  <div class="container narrow text-center">
+    <h2 data-key="educationTitle">Education</h2>
+    <div class="education-item">
+      <h3 data-key="educationDegree">Bachelor of Informatics Engineering</h3>
+      <p data-key="educationUniversity"><strong>KrisnaDwipayana University</strong> (2021 – 2025)</p>
+      <p data-key="educationGPA">GPA: 3.29</p>
+      <p data-key="educationThesis"><em>Thesis:</em> Classification of Angora and Persian Cat Breeds Using Geometric Feature Extraction Based on Shape and Support Vector Machine (SVM) Algorithm</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORK EXPERIENCE ================= -->
+<section id="experience" class="section gray">
+  <div class="container narrow">
+    <h2 data-key="experienceTitle">Work Experience</h2>
+
+    <div class="experience-card">
+      <h3 data-key="exp1Title">Fullstack Web Development Basic (Internship)</h3>
+      <p data-key="exp1Date"><strong>Feb 2024 – Jun 2024</strong></p>
+      <ul>
+        <li data-key="exp1Li1">Learned fundamentals of web development</li>
+        <li data-key="exp1Li2">Created simple website project assignments</li>
+        <li data-key="exp1Li3">Developed final project: Pertamina website</li>
+      </ul>
+    </div>
+
+    <div class="experience-card">
+      <h3 data-key="exp2Title">Production Machine Maintenance Contractor (Freelance)</h3>
+      <p data-key="exp2Date"><strong>Sep 2022 – Aug 2025</strong></p>
+      <ul>
+        <li data-key="exp2Li1">Performed maintenance of painting and welding production machines at PT Astra Honda Motor</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= CERTIFICATES / TRAINING ================= -->
+<section id="certificates" class="section">
+  <div class="container narrow">
+    <h2 data-key="certificatesTitle">Certificates / Training</h2>
+
+    <!-- Certificate 1 -->
+    <div class="certificate-card">
+      <h3 data-key="cert1Title">Certificate of Competency: Fullstack Web Development Basic</h3>
+      <p data-key="cert1Issuer"><strong>Issuer:</strong> PT Global Investment Indonesia</p>
+      <p data-key="cert1Date"><strong>Date:</strong> June 30, 2024 – Unlimited</p>
+      <a href="https://drive.google.com/file/d/1eDqCiEUQQfurObBsUHer5sG09JOhILOv/view?usp=sharing" 
+         target="_blank" class="btn-link" data-key="cert1Link">
+        View Certificate
+      </a>
+    </div>
+
+    <!-- Certificate 2 -->
+    <div class="certificate-card">
+      <h3 data-key="cert2Title">Cybersecurity & Hacker Training</h3>
+      <p data-key="cert2Issuer"><strong>Issuer:</strong> Mata Hacker</p>
+      <p data-key="cert2Date"><strong>Date:</strong> August 19</p>
+      <a href="https://drive.google.com/file/d/1naZcOMzpYTCki_ODopyGmAl-tP6x5pb1/view?usp=sharing" 
+         target="_blank" class="btn-link" data-key="cert2Link">
+        View Certificate
+      </a>
+    </div>
+
+    <!-- Certificate 3 -->
+    <div class="certificate-card">
+      <h3 data-key="cert3Title">Algorithm & Programming Certificate</h3>
+      <p data-key="cert3Issuer"><strong>Issuer:</strong> LAB ELITS, Universitas Krisnadwipayana</p>
+      <p data-key="cert3Date"><strong>Date:</strong> November 18, 2022</p>
+      <a href="https://drive.google.com/file/d/1JJ78u3_CUbpjUrAAEdcAYCgHBmS7K9p1/view?usp=sharing" 
+         target="_blank" class="btn-link" data-key="cert3Link">
+        View Certificate
+      </a>
+    </div>
+
+    <!-- Certificate 4 -->
+    <div class="certificate-card">
+      <h3 data-key="cert4Title">SEO & Digital Marketing Training</h3>
+      <p data-key="cert4Issuer"><strong>Issuer:</strong> FastCampus</p>
+      <p data-key="cert4Date"><strong>Date:</strong> July 30, 2024</p>
+      <a href="#" target="_blank" class="btn-link" data-key="cert4Link">
+        View Certificate
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="section gray">
+  <div class="container text-center">
+    <h2 data-key="skillsTitle">Skills</h2>
+    <div class="grid" style="justify-content:center;">
+      <div class="card" data-key="skill1">HTML, CSS, JavaScript</div>
+      <div class="card" data-key="skill2">Python & Flask</div>
+      <div class="card" data-key="skill3">MongoDB</div>
+      <div class="card" data-key="skill4">REST API</div>
+      <div class="card" data-key="skill5">UI / UX Design</div>
+      <div class="card" data-key="skill6">Bootstrap</div>
+      <div class="card" data-key="skill7">MS Office</div>
+      <div class="card" data-key="skill8">Machine Learning</div>
+      <div class="card" data-key="skill9">React JS</div>
+      <div class="card" data-key="skill10">Front-End Web</div>
+      <div class="card" data-key="skill11">AI Prompt</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="section">
+  <div class="container text-center">
+    <h2 data-key="projectsTitle">Projects</h2>
+    <div class="grid" id="projectList" style="justify-content:center;">
+      <p data-key="projectsLoading">Loading projects...</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section gray">
+  <div class="container narrow text-center">
+    <h2 data-key="contactTitle">Message / Feedback</h2>
+
+    <form class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" data-key="contactName" required>
+      <input type="email" name="email" placeholder="Your Email" data-key="contactEmailInput" required>
+      <textarea name="message" rows="5" placeholder="Your Message" data-key="contactMessage" required></textarea>
+      <button type="submit" class="btn-primary" data-key="contactSubmit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <p data-key="footer">© 2025 Daffa Malika Ginting</p>
+</footer>
+
+<!-- MAIN JS -->
+<script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
